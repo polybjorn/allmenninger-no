@@ -1,5 +1,6 @@
 node_modules/
 dist/
 .astro/
-.claude/
+.claude/*
+!.claude/CLAUDE.md
 .DS_Store

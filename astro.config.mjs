@@ -6,10 +6,11 @@ import sitemap from '@astrojs/sitemap';
 import { locales, defaultLocale } from './src/i18n/locales.js';
 import { rehypeNbsp } from './src/plugins/rehype-nbsp.mjs';
 
-// Preview deployment on GitHub Pages. At launch: site back to
-// 'https://allmenninger.no' and drop `base`. Preview builds also skip the
-// sitemap and carry a noindex meta (Layout.astro), both keyed on this check,
-// so the preview never competes with the live Netlify site.
+// Preview deployment on GitHub Pages. At launch the default below becomes
+// 'https://allmenninger.no' and nothing else here changes: `base` follows the
+// site, so the launched site has none. Preview builds also skip the sitemap and
+// carry a noindex meta (Layout.astro), both keyed on this check, so the preview
+// never competes with the live Netlify site.
 // LAUNCH_SITE builds the launch state ahead of time, so tools/site-compare can
 // check the sitemap and indexing the preview leaves out.
 const site = process.env.LAUNCH_SITE ?? 'https://polybjorn.github.io';
@@ -24,9 +25,10 @@ const pluginsDigest = createHash('sha256')
 
 export default defineConfig({
   site,
-  // A branch preview on the fleet's site-preview server lands on a subpath of
-  // its own; scripts/build-preview.mjs sets this to match.
-  base: process.env.PREVIEW_BASE ?? '/allmenninger-no',
+  // The Pages preview sits under the repo name; the site on its own domain sits
+  // at the root. A branch preview on the fleet's site-preview server lands on
+  // a subpath of its own; scripts/build-preview.mjs sets this to match.
+  base: process.env.PREVIEW_BASE ?? (isPreview ? '/allmenninger-no' : '/'),
   integrations: isPreview ? [] : [
     sitemap({
       i18n: {
