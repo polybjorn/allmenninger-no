@@ -7,22 +7,17 @@ hver gang noe endres.
 
 ## Slik blir en endring publisert
 
-1. Du endrer en fil her på GitHub, i nettleseren, selv eller med et AI-verktøy.
-2. Når endringen lagres ("Commit changes"), bygger GitHub siden og kjører en
-   test som sjekker teksten, språkene og bildene.
-3. Er testen grønn, ligger den nye versjonen ute etter et par minutter. Feiler
-   den, får du en e-post, og siden blir stående på den forrige versjonen som
+1. Du ber Claude om en endring, i appen på maskinen din eller på nett.
+2. Claude gjør endringen, kjører testene som sjekker siden, språkene og
+   bildene, og viser deg hva som er endret.
+3. Når du sier «publiser», sendes endringen til `main`. GitHub bygger siden på
+   nytt, og den nye versjonen ligger ute etter et par minutter. Feiler testene,
+   får du en e-post, og siden blir stående på den forrige versjonen som
    fungerte.
 
-Det er ingen forhåndsvisning før endringen lagres. Blir noe feil, angres det
-med "Revert", som er forklart i veiledningen.
-
-## Veiledning
-
-[docs/vedlikehold.md](docs/vedlikehold.md) forklarer alt steg for steg: første
-innlogging, hvordan du endrer tekst og bytter bilder, hvordan du ber et
-AI-verktøy om en endring, hva en feilet publisering er, hvordan du angrer, og
-domenet og e-posten hos one.com.
+Det er ingen forhåndsvisning utover det Claude viser deg før du sier
+«publiser». Blir noe feil, be Claude angre endringen. Reglene Claude følger
+står i [AGENTS.md](AGENTS.md).
 
 ## Hvor ting ligger
 

@@ -119,7 +119,8 @@ drop it in a future major. Migrating it to `processor: unified({...})` needs
 for a site this size, so it has not been done. `test/build.test.mjs` fails if
 smart punctuation ever turns on, which is the risk the migration was for.
 
-**Page copy is Lene's and is pinned.** `test/copy.test.mjs` diffs the built
-text against a snapshot of her 2026-09-22 site. Reordering DOM text fails it.
+**Page copy is Lene's and is pinned on the forge.** `test/copy.test.mjs`
+diffs the built text against a snapshot of her 2026-09-22 site. Reordering DOM
+text fails it.
 The Om facts are laid out below the prose visually while staying before it in
 the DOM for exactly that reason.
