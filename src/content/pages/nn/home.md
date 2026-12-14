@@ -102,7 +102,6 @@ gallery:
         src: "galleri-born-brygge.jpg"
         alt: "Born på ei brygge som ser på ein måse i flukt over vatnet"
       caption: "Born og fugleliv ved brygga"
-      tall: true
     - image:
         src: "galleri-sau-beite.jpg"
         alt: "Sau på beite i grønt kystlandskap ved sjøen i regnvêr"

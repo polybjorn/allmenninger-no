@@ -103,7 +103,6 @@ gallery:
         src: "galleri-born-brygge.jpg"
         alt: "Children on a jetty watching a gull in flight over the water"
       caption: "Children and birdlife by the jetty"
-      tall: true
     - image:
         src: "galleri-sau-beite.jpg"
         alt: "Sheep grazing in a green coastal landscape by the sea in the rain"

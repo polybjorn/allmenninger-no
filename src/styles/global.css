@@ -309,7 +309,9 @@ footer{
   .about{grid-template-columns:1fr; grid-template-areas:"media" "facts" "body";}
   .about-media img{aspect-ratio:16/10;}
   .hero-grid{grid-template-columns:1fr;}
-  .hero-media img{min-height:260px; border-radius:8px;}
+  /* Stacked, the portrait hero keeps its own height and fills more than a
+     screen, pushing the text below it out of view. */
+  .hero-media img{min-height:260px; max-height:70svh; border-radius:8px;}
   .hero-actions{padding-bottom:56px;}
   /* The original hid these entirely under 800px, which left the five section
      links reachable only by scrolling. A disclosure button would be the usual
