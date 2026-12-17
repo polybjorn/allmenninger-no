@@ -190,9 +190,12 @@ section.alt{background:var(--paper); border-top:1px solid var(--line); border-bo
 }
 .about-media{grid-area:media;}
 .about-body{grid-area:body;}
+/* The columns follow the length of each fact, so the long Background wraps to
+   as few lines as the short Base and no card stands half empty in a row the
+   longest one sets. A fact rewritten much longer or shorter needs them reset. */
 .about-facts{
   grid-area:facts;
-  display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px;
+  display:grid; grid-template-columns:1fr 0.6fr 1.4fr; gap:16px;
 }
 /* height:auto is load-bearing. Astro writes width/height attributes on every
    image for CLS, and those are definite dimensions, so aspect-ratio below is
@@ -307,6 +310,7 @@ footer{
   .gallery{grid-auto-rows:200px;}
   .gallery figure.tall{grid-row: span 1;}
   .about{grid-template-columns:1fr; grid-template-areas:"media" "facts" "body";}
+  .about-facts{grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));}
   .about-media img{aspect-ratio:16/10;}
   .hero-grid{grid-template-columns:1fr;}
   /* Stacked, the portrait hero keeps its own height and fills more than a
