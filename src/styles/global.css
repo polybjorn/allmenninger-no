@@ -195,7 +195,7 @@ section.alt{background:var(--paper); border-top:1px solid var(--line); border-bo
    longest one sets. A fact rewritten much longer or shorter needs them reset. */
 .about-facts{
   grid-area:facts;
-  display:grid; grid-template-columns:1fr 0.6fr 1.4fr; gap:16px;
+  display:grid; grid-template-columns:1fr 0.6fr 1.4fr; gap:16px; align-items:start;
 }
 /* height:auto is load-bearing. Astro writes width/height attributes on every
    image for CLS, and those are definite dimensions, so aspect-ratio below is
