@@ -1,5 +1,6 @@
 // A line that starts with a dash, or splits a number from its unit, its month,
-// its thousands or the rest of a phone number, reads as broken. text-wrap
+// its thousands, the noun it orders (7. klasse) or the rest of a phone number,
+// reads as broken. text-wrap
 // (global.css) only picks where lines break, so the glue sits in the text: a
 // no-break space before every dash and inside these groups, in every element
 // and in the HTML a content file writes by hand, such as the FAQ <summary>.
@@ -8,6 +9,7 @@ const RULES = [
   [/(\d) (?=\d)/g, '$1 '],
   [/(\d) (?=(?:kr|cm|mm|minutter|måneder|måned|år)(?![\wæøå]))/g, '$1 '],
   [/(\d\.?) (?=(?:januar|februar|mars|april|mai|juni|juli|august|september|oktober|november|desember)(?![\wæøå]))/g, '$1 '],
+  [/\b(\d{1,2}\.) (?=[a-zæøå])/g, '$1 '],
   [/\b(ca\.?) (?=\d)/g, '$1 '],
 ];
 const RAW = new Set(['code', 'pre', 'script', 'style']);
