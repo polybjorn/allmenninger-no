@@ -95,7 +95,7 @@ test('smart punctuation stays off, so the copy keeps the marks it was typed with
 test('the no-break rules glue a dash, a price, a phone number and a size', () => {
   assert.equal(glue('samarbeidsprosjekt – dette kan'), 'samarbeidsprosjekt\u00a0– dette kan');
   assert.equal(glue('7 800 kr'), '7\u00a0800\u00a0kr');
-  assert.equal(glue('480 05 508'), '480\u00a005\u00a0508');
+  assert.equal(glue('000 00 000'), '000\u00a000\u00a0000');
   assert.equal(glue('20 år som rådgjevar, ca 1 måned'), '20\u00a0år som rådgjevar, ca\u00a01\u00a0måned');
   for (const text of ['2025–2026', 'over 20 års erfaring', 'ENK, starta i 2025.']) assert.equal(glue(text), text);
 });
