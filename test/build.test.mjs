@@ -97,6 +97,7 @@ test('the no-break rules glue a dash, a price, a phone number and a size', () =>
   assert.equal(glue('7 800 kr'), '7\u00a0800\u00a0kr');
   assert.equal(glue('000 00 000'), '000\u00a000\u00a0000');
   assert.equal(glue('20 år som rådgjevar, ca 1 måned'), '20\u00a0år som rådgjevar, ca\u00a01\u00a0måned');
+  assert.equal(glue('frå 6. desember 2026'), 'frå 6.\u00a0desember 2026');
   for (const text of ['2025–2026', 'over 20 års erfaring', 'ENK, starta i 2025.']) assert.equal(glue(text), text);
 });
 
