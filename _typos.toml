@@ -15,10 +15,11 @@ extend-exclude = [
 ]
 
 # Norwegian words and names that survive outside src/content: the client's name
-# in comments and the README, the section name the ported stylesheet uses, the
+# in comments and the README, the word she publishes with, the section name the ported stylesheet uses, the
 # photo filenames and the month names in the line-break rule.
 [default.extend-words]
 Lene = "Lene"
+publiser = "publiser"
 lene = "lene"
 produkt = "produkt"
 som = "som"
