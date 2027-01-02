@@ -184,7 +184,7 @@ const others = available.filter((l) => l.code !== lang);
           <h2>{data.contact.heading}</h2>
           <p>{data.contact.body}</p>
         </div>
-        <a class="btn" href={`mailto:${data.contact.email}`}>{data.contact.email}</a>
+        <a class="btn" href={`mailto:${data.contact.email}`}>{data.contact.email.split('@')[0]}@<wbr />{data.contact.email.split('@')[1]}</a>
       </div>
     </div>
   </section>

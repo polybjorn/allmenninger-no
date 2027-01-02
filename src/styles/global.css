@@ -262,7 +262,7 @@ section.alt .tl-item::before{border-color:var(--paper);}
 
 /* Galleri */
 .gallery{
-  display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  display:grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   grid-auto-rows:220px; gap:16px;
 }
 .gallery figure{
@@ -310,7 +310,7 @@ footer{
   .gallery{grid-auto-rows:200px;}
   .gallery figure.tall{grid-row: span 1;}
   .about{grid-template-columns:1fr; grid-template-areas:"media" "facts" "body";}
-  .about-facts{grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));}
+  .about-facts{grid-template-columns:repeat(auto-fit, minmax(min(240px, 100%), 1fr));}
   .about-media img{aspect-ratio:16/10;}
   .hero-grid{grid-template-columns:1fr;}
   /* Stacked, the portrait hero keeps its own height and fills more than a
@@ -377,3 +377,15 @@ footer{
    prose and the lead the full width, which ran to 126 and 94 characters. The
    cap is in ch, so it follows each paragraph's own font size. */
 .hero p.lead, .section-head p, .about-body p, .tl-item p{max-width:66ch;}
+
+/* Below the narrowest phone, which is a 390px one zoomed to 200% (195px). Long
+   words break, hyphenated where the browser has a dictionary, and the boxes
+   give up padding so there is room left for the words. The email address gets
+   no hyphen, since one would read as part of it: it breaks at the <wbr> after
+   the @. */
+@media (max-width: 319.98px){
+  body{hyphens:auto; overflow-wrap:anywhere;}
+  .card-body{padding:20px 16px;}
+  .contact-box{padding:24px 12px;}
+  .contact-box .btn{padding:13px 8px; font-size:0.85rem; hyphens:manual;}
+}
